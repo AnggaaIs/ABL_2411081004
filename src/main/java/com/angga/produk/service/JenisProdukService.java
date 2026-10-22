@@ -6,9 +6,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import com.angga.produk.entity.JenisProduk;
-import com.angga.produk.entity.Produk;
 import com.angga.produk.repository.JenisProdukRepository;
-import com.angga.produk.repository.ProdukRepository;
 
 @Service
 public class JenisProdukService {
