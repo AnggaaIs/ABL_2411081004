@@ -22,7 +22,7 @@ public class ProdukService {
   }
 
   public List<Produk> getAllProduk() {
-    log.info("Mengambil semua produk");
+    log.info("Mengambil semua produk....");
     return produkRepository.findAll();
   }
 
